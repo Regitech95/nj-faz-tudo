@@ -1,0 +1,125 @@
+/* ==========================================
+   LOADER — USA EXATAMENTE A LOGO ORIGINAL
+   ========================================== */
+
+.loader-tela {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #0A2342 0%, #1E3A5F 50%, #0A2342 100%);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.loader-tela.oculto {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-centro {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Logo original dele, sem recriar nada */
+.loader-logo-original {
+    width: 80px;
+    height: auto;
+    object-fit: contain;
+    transform-origin: center center;
+    animation: logoCrescer 3.5s ease forwards,
+               logoBalancar 1s ease 3.5s,
+               logoDesmontar 2s ease forwards 4.5s;
+}
+
+/* 1. Logo começa pequena e cresce */
+@keyframes logoCrescer {
+    0% {
+        width: 80px;
+        transform: scale(0.1);
+        opacity: 0;
+    }
+    60% {
+        width: 300px;
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        width: 300px;
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* 2. Balança antes de abrir */
+@keyframes logoBalancar {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(-4deg);
+    }
+    75% {
+        transform: rotate(4deg);
+    }
+}
+
+/* 3. Desmontar levemente sem cair até o fim da tela */
+@keyframes logoDesmontar {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        filter: none;
+    }
+    20% {
+        transform: translate(-12px, 10px) rotate(-3deg);
+    }
+    40% {
+        transform: translate(10px, 14px) rotate(3deg);
+    }
+    60% {
+        transform: translate(-8px, 18px) rotate(-2deg);
+    }
+    80% {
+        transform: translate(6px, 22px) rotate(2deg);
+    }
+    100% {
+        transform: translate(0, 30px) rotate(0deg);
+        filter: blur(0.4px);
+        opacity: 0.9;
+    }
+}
+
+.loader-texto {
+    margin-top: 30px;
+    color: #CBD5E0;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Barra de confiança no topo */
+.barra-confianca {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+    background: linear-gradient(135deg, #FF7A00 0%, #E66A00 100%);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 10px 24px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(255, 122, 0, 0.35);
+}
+
+.barra-confianca i {
+    margin: 0 8px;
+}
