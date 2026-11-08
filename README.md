@@ -11,4 +11,4 @@ Site responsivo para apresentação de serviços de manutenção, reparos e serv
 ## ▶️ Como executar o projeto localmente
 1. Clone o repositório:
 ```bash
-git clone https://github.com/SEU_USUARIO/nj-faz-tudo.git
+git clone https://github.com/Regitech95/nj-faz-tudo.git
