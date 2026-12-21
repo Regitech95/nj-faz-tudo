@@ -5,26 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NJ Faz Tudo — Serviços Domésticos | Elétrica, Hidráulica e Muito Mais</title>
     <link rel="stylesheet" href="estilo.css">
-    <link rel="stylesheet" href="loader.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <!-- Loader: Apenas logo original NJ, sem redesenhar -->
-<div class="loader-tela" id="loader">
-    <div class="loader-centro">
-        <img src="imagens/logo-nj.png" alt="NJ Faz Tudo" class="loader-logo-original">
-    </div>
-    <p class="loader-texto">Preparando tudo para você...</p>
-</div>
-
-    <!-- Barra de Confiança -->
-    <div class="barra-confianca">
-        <i class="fas fa-clock"></i> Resposta em até 30min
-        <span style="margin: 0 12px;">|</span>
-        <i class="fas fa-tag"></i> Orçamento grátis
-    </div>
 
     <!-- Navegação -->
     <nav class="navbar">
@@ -66,16 +50,7 @@
                     <span><i class="fab fa-whatsapp"></i> Atendimento direto comigo</span>
                 </div>
 
-                <div class="avaliacao">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <span class="avaliacao-texto">Clientes aprovam</span>
-                </div>
-
-                <a href="https://wa.me/5535910193220?text=Olá! Vim pelo site e gostaria de um orçamento grátis. Preciso de ajuda com:" target="_blank" class="btn-principal">
+                <a href="https://wa.me/5535910193220" target="_blank" class="btn-principal">
                     <i class="fab fa-whatsapp"></i> Solicitar Orçamento Grátis
                 </a>
             </div>
@@ -122,7 +97,7 @@
 
                 <div class="cartao-servico">
                     <div class="icone-servico"><i class="fas fa-wrench"></i></div>
-                    <h3>Reparos Gerais</h3>
+                    <h3>Serviços Gerais</h3>
                     <p>Fixação de quadros, prateleiras, suportes, pequenos reparos e ajustes na casa.</p>
                 </div>
 
@@ -143,7 +118,7 @@
 
             <p class="aviso-imagens">Imagens ilustrativas</p>
 
-                       <div class="grade-exemplos">
+            <div class="grade-exemplos">
                 <div class="cartao-exemplo">
                     <img src="imagens/eletrica.jpg" alt="Serviços de elétrica">
                     <h4>Elétrica</h4>
@@ -161,7 +136,7 @@
                     <h4>Caixa d'Água</h4>
                 </div>
                 <div class="cartao-exemplo">
-                    <img src="imagens/reparos-gerais.jpg" alt="Reparos Gerais">
+                    <img src="imagens/gerais.jpg" alt="Serviços gerais">
                     <h4>Reparos Gerais</h4>
                 </div>
                 <div class="cartao-exemplo">
@@ -205,7 +180,7 @@
 
             <div class="contato-conteudo">
                 <div class="info-contato">
-                    <a href="https://wa.me/5535910193220?text=Olá! Vim pelo site e gostaria de um orçamento grátis. Preciso de ajuda com:" target="_blank" class="link-contato">
+                    <a href="https://wa.me/5535910193220" target="_blank" class="link-contato">
                         <i class="fab fa-whatsapp"></i>
                         <div>
                             <strong>WhatsApp</strong>
@@ -241,12 +216,12 @@
                         <i class="fas fa-clock"></i>
                         <div>
                             <strong>Horário</strong>
-                            <p>Segunda a Sexta: 7h30 às 17h30 • Sábado: 8h às 13h</p>
+                            <p>Segunda a Sábado — 8h às 18h</p>
                         </div>
                     </div>
                 </div>
 
-                <a href="https://wa.me/5535910193220?text=Olá! Vim pelo site e gostaria de um orçamento grátis. Preciso de ajuda com:" target="_blank" class="btn-grande">
+                <a href="https://wa.me/5535910193220" target="_blank" class="btn-grande">
                     <i class="fab fa-whatsapp"></i> Falar Agora no WhatsApp
                 </a>
             </div>
@@ -264,20 +239,12 @@
     </footer>
 
     <!-- Botão flutuante do WhatsApp -->
-    <a href="https://wa.me/5535910193220?text=Olá! Vim pelo site e gostaria de um orçamento grátis. Preciso de ajuda com:" target="_blank" class="whatsapp-flutuante">
+    <a href="https://wa.me/5535910193220" target="_blank" class="whatsapp-flutuante">
         <i class="fab fa-whatsapp"></i>
     </a>
 
     <!-- Script -->
     <script>
-       // Loader: logo original cresce, balança, desmonta e some
-window.addEventListener('load', () => {
-    const loader = document.getElementById('loader');
-    setTimeout(() => {
-        loader.classList.add('oculto');
-    }, 7000); // 7s total
-});
-
         // Menu mobile
         const menuBtn = document.getElementById('menuBtn');
         const navLinks = document.getElementById('navLinks');

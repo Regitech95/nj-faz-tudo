@@ -1,5 +1,5 @@
 /* ==========================================
-   LOADER — USA EXATAMENTE A LOGO ORIGINAL
+   LOADER — CAIXA DE FERRAMENTAS
    ========================================== */
 
 .loader-tela {
@@ -8,7 +8,7 @@
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: linear-gradient(135deg, #0A2342 0%, #1E3A5F 50%, #0A2342 100%);
+    background: linear-gradient(135deg, #0A2342 0%, #1E3A5F 100%);
     z-index: 9999;
     display: flex;
     align-items: center;
@@ -22,86 +22,99 @@
     visibility: hidden;
 }
 
-.loader-centro {
+.loader-caixa {
     position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 120px;
+    height: 80px;
+    background: linear-gradient(135deg, #FF7A00 0%, #E66A00 100%);
+    border-radius: 8px 8px 12px 12px;
+    box-shadow: 0 8px 25px rgba(255, 122, 0, 0.4);
+    animation: balancar-caixa 1.2s ease-in-out infinite;
 }
 
-/* Logo original dele, sem recriar nada */
-.loader-logo-original {
-    width: 80px;
-    height: auto;
-    object-fit: contain;
-    transform-origin: center center;
-    animation: logoCrescer 3.5s ease forwards,
-               logoBalancar 1s ease 3.5s,
-               logoDesmontar 2s ease forwards 4.5s;
+.loader-caixa::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 14px;
+    background: #FFD700;
+    border-radius: 4px;
 }
 
-/* 1. Logo começa pequena e cresce */
-@keyframes logoCrescer {
-    0% {
-        width: 80px;
-        transform: scale(0.1);
-        opacity: 0;
-    }
-    60% {
-        width: 300px;
-        transform: scale(1);
-        opacity: 1;
-    }
-    100% {
-        width: 300px;
-        transform: scale(1);
-        opacity: 1;
-    }
+.loader-ferramenta {
+    position: absolute;
+    font-size: 20px;
+    color: #FFFFFF;
+    opacity: 0;
+    animation: jogar-ferramenta 1.2s ease-in-out infinite;
 }
 
-/* 2. Balança antes de abrir */
-@keyframes logoBalancar {
+.loader-ferramenta:nth-child(1) {
+    left: 10px;
+    top: -30px;
+    animation-delay: 0s;
+}
+
+.loader-ferramenta:nth-child(2) {
+    left: 35px;
+    top: -35px;
+    animation-delay: 0.15s;
+}
+
+.loader-ferramenta:nth-child(3) {
+    left: 60px;
+    top: -28px;
+    animation-delay: 0.3s;
+}
+
+.loader-ferramenta:nth-child(4) {
+    left: 85px;
+    top: -32px;
+    animation-delay: 0.45s;
+}
+
+.loader-ferramenta:nth-child(5) {
+    left: 20px;
+    top: -15px;
+    animation-delay: 0.6s;
+}
+
+.loader-texto {
+    margin-top: 24px;
+    color: #CBD5E0;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+@keyframes balancar-caixa {
     0%, 100% {
-        transform: rotate(0deg);
-    }
-    25% {
         transform: rotate(-4deg);
     }
-    75% {
+    50% {
         transform: rotate(4deg);
     }
 }
 
-/* 3. Desmontar levemente sem cair até o fim da tela */
-@keyframes logoDesmontar {
+@keyframes jogar-ferramenta {
     0% {
-        transform: translate(0, 0) rotate(0deg);
-        filter: none;
+        opacity: 0;
+        transform: translateY(20px) rotate(0deg);
     }
     20% {
-        transform: translate(-12px, 10px) rotate(-3deg);
-    }
-    40% {
-        transform: translate(10px, 14px) rotate(3deg);
-    }
-    60% {
-        transform: translate(-8px, 18px) rotate(-2deg);
+        opacity: 1;
+        transform: translateY(0) rotate(10deg);
     }
     80% {
-        transform: translate(6px, 22px) rotate(2deg);
+        opacity: 1;
+        transform: translateY(-40px) rotate(-10deg);
     }
     100% {
-        transform: translate(0, 30px) rotate(0deg);
-        filter: blur(0.4px);
-        opacity: 0.9;
+        opacity: 0;
+        transform: translateY(-60px) rotate(0deg);
     }
-}
-
-.loader-texto {
-    margin-top: 30px;
-    color: #CBD5E0;
-    font-size: 1rem;
-    font-weight: 500;
 }
 
 /* Barra de confiança no topo */
@@ -122,4 +135,22 @@
 
 .barra-confianca i {
     margin: 0 8px;
+}
+
+/* Estrelas de avaliação */
+.avaliacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 24px;
+    font-size: 1rem;
+    color: #FFD700;
+    font-weight: 600;
+}
+
+.avaliacao-texto {
+    color: #CBD5E0;
+    font-size: 0.95rem;
+    font-weight: 500;
 }
