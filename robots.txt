@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://regitech95.github.io/nj-faz-tudo/sitemap.xml
+Sitemap: https://njfaztudo.netlify.app/sitemap.xml
