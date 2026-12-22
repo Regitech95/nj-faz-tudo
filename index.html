@@ -3,23 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NJ Faz Tudo — Serviços Domésticos | Elétrica, Hidráulica e Muito Mais</title>
-    <link rel="stylesheet" href="estilo.css">
+    <title>NJ Faz Tudo — Serviços Domésticos em Guaxupé/MG | Elétrica, Hidráulica e Muito Mais</title>
+    <meta name="description" content="Serviços domésticos em Guaxupé/MG e região: elétrica básica, hidráulica, montagem de móveis, caixa d'água e reparos gerais. Orçamento grátis pelo WhatsApp e garantia de 90 dias.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (prévia ao compartilhar o link) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="NJ Faz Tudo">
+    <meta property="og:title" content="NJ Faz Tudo — Serviços Domésticos em Guaxupé/MG">
+    <meta property="og:description" content="Elétrica, hidráulica, montagem de móveis e reparos gerais, com orçamento grátis pelo WhatsApp e garantia de 90 dias.">
+    <meta property="og:image" content="https://regitech95.github.io/nj-faz-tudo/imagens/logo-nj.png">
+    <meta property="og:url" content="https://regitech95.github.io/nj-faz-tudo/">
+    <link rel="canonical" href="https://regitech95.github.io/nj-faz-tudo/">
+
+    <link rel="icon" type="image/png" href="imagens/logo-nj.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- Dados estruturados para o Google entender o negócio -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "NJ Faz Tudo",
+        "description": "Serviços domésticos: elétrica básica, hidráulica, montagem de móveis, caixa d'água, reparos gerais e apoio em tecnologia.",
+        "image": "imagens/logo-nj.png",
+        "telephone": "+55-35-91019-3220",
+        "areaServed": {
+            "@type": "City",
+            "name": "Guaxupé",
+            "containedInPlace": {
+                "@type": "State",
+                "name": "Minas Gerais"
+            }
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "08:00",
+                "closes": "17:30"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "08:00",
+                "closes": "14:00"
+            }
+        ],
+        "sameAs": [
+            "https://www.instagram.com/njfaztudo",
+            "https://www.facebook.com/profile.php?id=61593687133968"
+        ]
+    }
+    </script>
 </head>
 <body>
 
+    <!-- Tela de carregamento -->
+    <div class="loader-tela" id="loader" aria-hidden="true">
+        <img src="imagens/logo-nj.png" alt="" class="loader-logo">
+        <p class="loader-nome">NJ Faz Tudo</p>
+        <div class="loader-barra"><span class="loader-progresso"></span></div>
+    </div>
+
     <!-- Navegação -->
-    <nav class="navbar">
+    <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">
-                <img src="imagens/logo-nj.png" alt="NJ Faz Tudo" class="logo-imagem">
+            <a href="#inicio" class="logo" aria-label="NJ Faz Tudo — voltar ao início">
+                <img src="imagens/logo-nj.png" alt="Logo NJ Faz Tudo" class="logo-imagem">
                 <span class="logo-texto">Faz Tudo</span>
             </a>
-            
-            <button class="menu-btn" id="menuBtn">
-                <i class="fas fa-bars"></i>
+
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                <i class="fas fa-bars" aria-hidden="true"></i>
             </button>
 
             <ul class="nav-links" id="navLinks">
@@ -27,211 +88,296 @@
                 <li><a href="#servicos">Serviços</a></li>
                 <li><a href="#exemplos">Como posso te ajudar?</a></li>
                 <li><a href="#diferenciais">Por que eu?</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
 
             <div class="nav-redes">
-                <a href="https://www.instagram.com/njfaztudo" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=61593687133968" target="_blank"><i class="fab fa-facebook-square"></i></a>
+                <a href="https://www.instagram.com/njfaztudo" target="_blank" rel="noopener" aria-label="Instagram da NJ Faz Tudo (abre em nova aba)"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61593687133968" target="_blank" rel="noopener" aria-label="Facebook da NJ Faz Tudo (abre em nova aba)"><i class="fab fa-facebook-square" aria-hidden="true"></i></a>
             </div>
         </div>
     </nav>
 
-    <!-- Cabeçalho / Início -->
-    <section id="inicio" class="hero">
-        <div class="hero-container">
-            <div class="hero-texto">
-                <h1>Soluções para sua casa,<br>com atenção e dedicação</h1>
-                <p class="hero-subtitulo">Do reparo simples ao trabalho mais detalhado, cuido do seu lar como se fosse o meu.</p>
-                
-                <div class="hero-destaques">
-                    <span><i class="fas fa-star"></i> Trabalho feito com carinho</span>
-                    <span><i class="fas fa-map-marker-alt"></i> Atendo Guaxupé e região</span>
-                    <span><i class="fab fa-whatsapp"></i> Atendimento direto comigo</span>
-                </div>
+    <main>
+        <!-- Início -->
+        <section id="inicio" class="hero">
+            <div class="hero-container">
+                <div class="hero-texto reveal">
+                    <h1>Soluções para sua casa,<br>com atenção e dedicação</h1>
+                    <p class="hero-subtitulo">Do reparo simples ao trabalho mais detalhado, cuido do seu lar como se fosse o meu.</p>
 
-                <a href="https://wa.me/5535910193220" target="_blank" class="btn-principal">
-                    <i class="fab fa-whatsapp"></i> Solicitar Orçamento Grátis
-                </a>
-            </div>
-            
-            <div class="hero-imagem">
-                <div class="caixa-principal">
-                    <img src="imagens/logo-nj.png" alt="NJ Faz Tudo" class="logo-destaque">
-                    <p>Serviços completos<br>para sua casa</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Serviços -->
-    <section id="servicos" class="servicos">
-        <div class="container">
-            <h2 class="titulo-secao">Meus Serviços</h2>
-            <p class="subtitulo-secao">Tudo o que você precisa, com atenção aos detalhes e compromisso com você.</p>
-
-            <div class="grade-servicos">
-                <div class="cartao-servico">
-                    <div class="icone-servico"><i class="fas fa-bolt"></i></div>
-                    <h3>Elétrica Básica</h3>
-                    <p>Troca de tomadas, lâmpadas, instalação de chuveiro, disjuntores e pequenos reparos elétricos.</p>
-                </div>
-
-                <div class="cartao-servico">
-                    <div class="icone-servico"><i class="fas fa-tint"></i></div>
-                    <h3>Hidráulica</h3>
-                    <p>Torneiras, vazamentos, reparos em canos, instalação de filtros e conexões em geral.</p>
-                </div>
-
-                <div class="cartao-servico">
-                    <div class="icone-servico"><i class="fas fa-archive"></i></div>
-                    <h3>Montagem de Móveis</h3>
-                    <p>Montagem, desmontagem e ajuste de armários, estantes, camas e móveis novos ou usados.</p>
-                </div>
-
-                <div class="cartao-servico">
-                    <div class="icone-servico"><i class="fas fa-water"></i></div>
-                    <h3>Caixa d'Água</h3>
-                    <p>Limpeza, instalação, manutenção e reparos em reservatórios e tubulações.</p>
-                </div>
-
-                <div class="cartao-servico">
-                    <div class="icone-servico"><i class="fas fa-wrench"></i></div>
-                    <h3>Serviços Gerais</h3>
-                    <p>Fixação de quadros, prateleiras, suportes, pequenos reparos e ajustes na casa.</p>
-                </div>
-
-                <div class="cartao-servico">
-                    <div class="icone-servico"><i class="fas fa-mobile-alt"></i></div>
-                    <h3>Apoio em Tecnologia</h3>
-                    <p>Configuração de equipamentos, ajuda com instalações e orientações simples.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Exemplos com imagens -->
-    <section id="exemplos" class="exemplos">
-        <div class="container">
-            <h2 class="titulo-secao">Como posso te ajudar?</h2>
-            <p class="subtitulo-secao">Veja os tipos de trabalho que realizo e imagine o que podemos fazer juntos.</p>
-
-            <p class="aviso-imagens">Imagens ilustrativas</p>
-
-            <div class="grade-exemplos">
-                <div class="cartao-exemplo">
-                    <img src="imagens/eletrica.jpg" alt="Serviços de elétrica">
-                    <h4>Elétrica</h4>
-                </div>
-                <div class="cartao-exemplo">
-                    <img src="imagens/hidraulica.jpg" alt="Serviços de hidráulica">
-                    <h4>Hidráulica</h4>
-                </div>
-                <div class="cartao-exemplo">
-                    <img src="imagens/moveis.jpg" alt="Montagem de móveis">
-                    <h4>Móveis</h4>
-                </div>
-                <div class="cartao-exemplo">
-                    <img src="imagens/caixa-dagua.jpg" alt="Manutenção de caixa d'água">
-                    <h4>Caixa d'Água</h4>
-                </div>
-                <div class="cartao-exemplo">
-                    <img src="imagens/gerais.jpg" alt="Serviços gerais">
-                    <h4>Reparos Gerais</h4>
-                </div>
-                <div class="cartao-exemplo">
-                    <img src="imagens/tecnologia.jpg" alt="Apoio em tecnologia">
-                    <h4>Tecnologia</h4>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Diferenciais -->
-    <section id="diferenciais" class="diferenciais">
-        <div class="container">
-            <h2 class="titulo-secao">Por que contratar o NJ Faz Tudo?</h2>
-            
-            <div class="grade-diferenciais">
-                <div class="diferencial">
-                    <i class="fas fa-check-circle"></i>
-                    <h3>Qualidade e Preço Justo</h3>
-                    <p>Serviço bem feito e valor que cabe no bolso — sem surpresas na hora de pagar.</p>
-                </div>
-                <div class="diferencial">
-                    <i class="fas fa-bolt"></i>
-                    <h3>Rápido e Confiável</h3>
-                    <p>Chego no horário combinado e entrego o trabalho com agilidade e atenção.</p>
-                </div>
-                <div class="diferencial">
-                    <i class="fas fa-shield-alt"></i>
-                    <h3>Garantia de 90 Dias</h3>
-                    <p>Tranquilidade para você saber que seu serviço está protegido.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contato -->
-    <section id="contato" class="contato">
-        <div class="container">
-            <h2 class="titulo-secao">Entre em Contato</h2>
-            <p class="subtitulo-secao">Vamos conversar sobre o que você precisa?</p>
-
-            <div class="contato-conteudo">
-                <div class="info-contato">
-                    <a href="https://wa.me/5535910193220" target="_blank" class="link-contato">
-                        <i class="fab fa-whatsapp"></i>
-                        <div>
-                            <strong>WhatsApp</strong>
-                            <p>(35) 91019-3220</p>
-                        </div>
-                    </a>
-                    
-                    <a href="https://www.instagram.com/njfaztudo" target="_blank" class="link-contato">
-                        <i class="fab fa-instagram"></i>
-                        <div>
-                            <strong>Instagram</strong>
-                            <p>@njfaztudo</p>
-                        </div>
-                    </a>
-                    
-                    <a href="https://www.facebook.com/profile.php?id=61593687133968" target="_blank" class="link-contato">
-                        <i class="fab fa-facebook-square"></i>
-                        <div>
-                            <strong>Facebook</strong>
-                            <p>NJ Faz Tudo</p>
-                        </div>
-                    </a>
-                    
-                    <div class="link-contato">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <strong>Atendimento</strong>
-                            <p>Guaxupé e região — MG</p>
-                        </div>
+                    <div class="hero-destaques">
+                        <span><i class="fas fa-star" aria-hidden="true"></i> Trabalho feito com carinho</span>
+                        <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Atendo Guaxupé e região</span>
+                        <span><i class="fab fa-whatsapp" aria-hidden="true"></i> Atendimento direto comigo</span>
                     </div>
-                    
-                    <div class="link-contato">
-                        <i class="fas fa-clock"></i>
-                        <div>
-                            <strong>Horário</strong>
-                            <p>Segunda a Sábado — 8h às 18h</p>
-                        </div>
+
+                    <a href="https://wa.me/5535910193220?text=Ol%C3%A1!%20Vi%20o%20site%20da%20NJ%20Faz%20Tudo%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-principal">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Solicitar Orçamento Grátis
+                    </a>
+                </div>
+
+                <div class="hero-imagem reveal">
+                    <div class="caixa-principal">
+                        <img src="imagens/logo-nj.png" alt="Logo NJ Faz Tudo" class="logo-destaque">
+                        <p>Serviços completos<br>para sua casa</p>
                     </div>
                 </div>
-
-                <a href="https://wa.me/5535910193220" target="_blank" class="btn-grande">
-                    <i class="fab fa-whatsapp"></i> Falar Agora no WhatsApp
-                </a>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Serviços -->
+        <section id="servicos" class="servicos">
+            <div class="container">
+                <h2 class="titulo-secao reveal">Meus Serviços</h2>
+                <p class="subtitulo-secao reveal">Tudo o que você precisa, com atenção aos detalhes e compromisso com você.</p>
+
+                <div class="grade-servicos">
+                    <article class="cartao-servico reveal">
+                        <div class="icone-servico"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+                        <h3>Elétrica Básica</h3>
+                        <p>Troca de tomadas, lâmpadas, instalação de chuveiro, disjuntores e pequenos reparos elétricos.</p>
+                    </article>
+
+                    <article class="cartao-servico reveal">
+                        <div class="icone-servico"><i class="fas fa-tint" aria-hidden="true"></i></div>
+                        <h3>Hidráulica</h3>
+                        <p>Torneiras, vazamentos, reparos em canos, instalação de filtros e conexões em geral.</p>
+                    </article>
+
+                    <article class="cartao-servico reveal">
+                        <div class="icone-servico"><i class="fas fa-archive" aria-hidden="true"></i></div>
+                        <h3>Montagem de Móveis</h3>
+                        <p>Montagem, desmontagem e ajuste de armários, estantes, camas e móveis novos ou usados.</p>
+                    </article>
+
+                    <article class="cartao-servico reveal">
+                        <div class="icone-servico"><i class="fas fa-water" aria-hidden="true"></i></div>
+                        <h3>Caixa d'Água</h3>
+                        <p>Limpeza, instalação, manutenção e reparos em reservatórios e tubulações.</p>
+                    </article>
+
+                    <article class="cartao-servico reveal">
+                        <div class="icone-servico"><i class="fas fa-wrench" aria-hidden="true"></i></div>
+                        <h3>Serviços Gerais</h3>
+                        <p>Fixação de quadros, prateleiras, suportes, pequenos reparos e ajustes na casa.</p>
+                    </article>
+
+                    <article class="cartao-servico reveal">
+                        <div class="icone-servico"><i class="fas fa-mobile-alt" aria-hidden="true"></i></div>
+                        <h3>Apoio em Tecnologia</h3>
+                        <p>Configuração de equipamentos, ajuda com instalações e orientações simples.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exemplos -->
+        <section id="exemplos" class="exemplos">
+            <div class="container">
+                <h2 class="titulo-secao reveal">Como posso te ajudar?</h2>
+                <p class="subtitulo-secao reveal">Veja os tipos de trabalho que realizo e imagine o que podemos fazer juntos.</p>
+
+                <p class="aviso-imagens reveal">Imagens ilustrativas</p>
+
+                <div class="grade-exemplos">
+                    <figure class="cartao-exemplo reveal">
+                        <div class="foto-exemplo">
+                            <img src="imagens/eletrica.jpg" alt="Serviços de elétrica residencial" loading="lazy">
+                        </div>
+                        <figcaption><h3>Elétrica</h3></figcaption>
+                    </figure>
+                    <figure class="cartao-exemplo reveal">
+                        <div class="foto-exemplo">
+                            <img src="imagens/hidraulica.jpg" alt="Serviços de hidráulica e encanamento" loading="lazy">
+                        </div>
+                        <figcaption><h3>Hidráulica</h3></figcaption>
+                    </figure>
+                    <figure class="cartao-exemplo reveal">
+                        <div class="foto-exemplo">
+                            <img src="imagens/moveis.jpg" alt="Montagem de móveis" loading="lazy">
+                        </div>
+                        <figcaption><h3>Móveis</h3></figcaption>
+                    </figure>
+                    <figure class="cartao-exemplo reveal">
+                        <div class="foto-exemplo">
+                            <img src="imagens/caixa-dagua.jpg" alt="Manutenção de caixa d'água" loading="lazy">
+                        </div>
+                        <figcaption><h3>Caixa d'Água</h3></figcaption>
+                    </figure>
+                    <figure class="cartao-exemplo reveal">
+                        <div class="foto-exemplo">
+                            <img src="imagens/reparos-gerais.jpg" alt="Reparos gerais em casa" loading="lazy">
+                        </div>
+                        <figcaption><h3>Reparos Gerais</h3></figcaption>
+                    </figure>
+                    <figure class="cartao-exemplo reveal">
+                        <div class="foto-exemplo">
+                            <img src="imagens/tecnologia.jpg" alt="Apoio em tecnologia e configuração de equipamentos" loading="lazy">
+                        </div>
+                        <figcaption><h3>Tecnologia</h3></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais -->
+        <section id="diferenciais" class="diferenciais">
+            <div class="container">
+                <h2 class="titulo-secao reveal">Por que contratar o NJ Faz Tudo?</h2>
+
+                <div class="grade-diferenciais">
+                    <article class="diferencial reveal">
+                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                        <h3>Qualidade e Preço Justo</h3>
+                        <p>Serviço bem feito e valor que cabe no bolso — sem surpresas na hora de pagar.</p>
+                    </article>
+                    <article class="diferencial reveal">
+                        <i class="fas fa-bolt" aria-hidden="true"></i>
+                        <h3>Rápido e Confiável</h3>
+                        <p>Chego no horário combinado e entrego o trabalho com agilidade e atenção.</p>
+                    </article>
+                    <article class="diferencial reveal">
+                        <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                        <h3>Garantia de 90 Dias</h3>
+                        <p>Tranquilidade para você saber que seu serviço está protegido.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Perguntas frequentes -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="titulo-secao reveal">Perguntas Frequentes</h2>
+                <p class="subtitulo-secao reveal">Tire suas dúvidas antes de pedir o orçamento.</p>
+
+                <div class="lista-faq">
+                    <div class="item-faq reveal">
+                        <h3>
+                            <button class="pergunta-faq" type="button" aria-expanded="false" aria-controls="resposta-1" id="pergunta-1">
+                                O orçamento é grátis?
+                                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-faq" id="resposta-1" role="region" aria-labelledby="pergunta-1" hidden>
+                            <p>Sim! Você pode pedir pelo WhatsApp sem custo nenhum. Me conte o que precisa (se puder, mande fotos do local) que eu te passo o valor antes de qualquer compromisso.</p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq reveal">
+                        <h3>
+                            <button class="pergunta-faq" type="button" aria-expanded="false" aria-controls="resposta-2" id="pergunta-2">
+                                O serviço tem garantia?
+                                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-faq" id="resposta-2" role="region" aria-labelledby="pergunta-2" hidden>
+                            <p>Sim, todos os serviços têm garantia de 90 dias. Se algo der problema nesse período por conta do trabalho realizado, é só me chamar que eu volto e resolvo.</p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq reveal">
+                        <h3>
+                            <button class="pergunta-faq" type="button" aria-expanded="false" aria-controls="resposta-3" id="pergunta-3">
+                                Quais cidades você atende?
+                                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-faq" id="resposta-3" role="region" aria-labelledby="pergunta-3" hidden>
+                            <p>Atendo Guaxupé/MG e região. Se você mora em alguma cidade vizinha, me chama no WhatsApp que a gente combina o deslocamento.</p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq reveal">
+                        <h3>
+                            <button class="pergunta-faq" type="button" aria-expanded="false" aria-controls="resposta-4" id="pergunta-4">
+                                Quais são as formas de pagamento?
+                                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-faq" id="resposta-4" role="region" aria-labelledby="pergunta-4" hidden>
+                            <p>A forma de pagamento é combinada antes do serviço, junto com o orçamento, para não ter surpresa para nenhum dos lados. Me chama no WhatsApp que a gente acerta o melhor jeito para você.</p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq reveal">
+                        <h3>
+                            <button class="pergunta-faq" type="button" aria-expanded="false" aria-controls="resposta-5" id="pergunta-5">
+                                Como funciona o agendamento e o prazo?
+                                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                        </h3>
+                        <div class="resposta-faq" id="resposta-5" role="region" aria-labelledby="pergunta-5" hidden>
+                            <p>Depois de aprovar o orçamento, a gente marca o dia e o horário que funcionam para você, de segunda a sexta, das 8h às 17h30, e aos sábados, das 8h às 14h. O prazo de execução depende do serviço e é combinado antes de começar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2 class="titulo-secao reveal">Entre em Contato</h2>
+                <p class="subtitulo-secao reveal">Vamos conversar sobre o que você precisa?</p>
+
+                <div class="contato-conteudo">
+                    <div class="info-contato reveal">
+                        <a href="https://wa.me/5535910193220?text=Ol%C3%A1!%20Vi%20o%20site%20da%20NJ%20Faz%20Tudo%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="link-contato">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <p>(35) 91019-3220</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.instagram.com/njfaztudo" target="_blank" rel="noopener" class="link-contato">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                            <div>
+                                <strong>Instagram</strong>
+                                <p>@njfaztudo</p>
+                            </div>
+                        </a>
+
+                        <a href="https://www.facebook.com/profile.php?id=61593687133968" target="_blank" rel="noopener" class="link-contato">
+                            <i class="fab fa-facebook-square" aria-hidden="true"></i>
+                            <div>
+                                <strong>Facebook</strong>
+                                <p>NJ Faz Tudo</p>
+                            </div>
+                        </a>
+
+                        <div class="link-contato">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div>
+                                <strong>Atendimento</strong>
+                                <p>Guaxupé e região — MG</p>
+                            </div>
+                        </div>
+
+                        <div class="link-contato">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                            <div>
+                                <strong>Horário</strong>
+                                <p>Segunda a sexta — 8h às 17h30<br>Sábado — 8h às 14h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/5535910193220?text=Ol%C3%A1!%20Vi%20o%20site%20da%20NJ%20Faz%20Tudo%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-grande reveal">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Falar Agora no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Rodapé -->
     <footer class="rodape">
         <div class="container">
-            <img src="imagens/logo-nj.png" alt="NJ Faz Tudo" class="logo-rodape">
+            <img src="imagens/logo-nj.png" alt="Logo NJ Faz Tudo" class="logo-rodape" loading="lazy">
             <p class="frase-rodape">"Seu lar merece cuidado, dedicação e um serviço que faz a diferença."</p>
             <p>NJ Faz Tudo — Serviços Domésticos de Confiança</p>
             <p class="pequeno">Guaxupé/MG e região</p>
@@ -239,37 +385,10 @@
     </footer>
 
     <!-- Botão flutuante do WhatsApp -->
-    <a href="https://wa.me/5535910193220" target="_blank" class="whatsapp-flutuante">
-        <i class="fab fa-whatsapp"></i>
+    <a href="https://wa.me/5535910193220?text=Ol%C3%A1!%20Vi%20o%20site%20da%20NJ%20Faz%20Tudo%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="whatsapp-flutuante" aria-label="Falar no WhatsApp (abre em nova aba)">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
     </a>
 
-    <!-- Script -->
-    <script>
-        // Menu mobile
-        const menuBtn = document.getElementById('menuBtn');
-        const navLinks = document.getElementById('navLinks');
-        
-        menuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('aberto');
-        });
-
-        // Fechar menu ao clicar em um link
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('aberto');
-            });
-        });
-
-        // Efeito de rolagem suave
-        document.querySelectorAll('a[href^="#"]').forEach(ancora => {
-            ancora.addEventListener('click', function(e) {
-                e.preventDefault();
-                const alvo = document.querySelector(this.getAttribute('href'));
-                if (alvo) {
-                    alvo.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-    </script>
+    <script src="script.js" defer></script>
 </body>
 </html>

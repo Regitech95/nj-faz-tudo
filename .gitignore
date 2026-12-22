@@ -1,0 +1,12 @@
+# Arquivos temporários do Windows
+desktop.ini
+Thumbs.db
+
+# Arquivos temporários do macOS
+.DS_Store
+
+# Arquivos temporários em geral
+*.tmp
+
+# Configurações locais do VS Code
+.vscode/
